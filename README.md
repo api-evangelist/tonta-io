@@ -64,5 +64,105 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Tonta is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://tonta.io
+Tonta provides Devani CDN, an upload infrastructure service that lets developers add file uploads to their sites with automatic image resizing, watermarking, WebP conversion, XMP metadata handling, and global CDN delivery without managing storage buckets. The platform offers multipart upload support with API keys, image variant generation, and embeddable widgets. A free plan is available, and the service includes a dashboard for managing uploaders, domain allow‑lists, and security settings.
+
+**Areas:** CDN · Upload Infrastructure
+
+## Tonta on APIs.io
+
+Everything profiled for Tonta is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tonta-io/](https://apis.io/providers/tonta-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Upload API](https://apis.io/apis/tonta-io/upload-api/) — File upload API allowing multipart uploads with API key, image variant generation, CDN URLs, and embeddable widget.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tonta Domain Security](https://apis.io/security/tonta-io/tonta-io-domain-security/)
+- [Tonta Vulnerability Disclosure](https://apis.io/security/tonta-io/tonta-io-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Tonta Plans Pricing](https://apis.io/plans/tonta-io/tonta-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tonta.io)
+- [Documentation](https://tonta.io/docs/)
+- [Pricing](https://tonta.io/pricing/)
+- [Support](https://tonta.io/support/)
+- [Changelog](https://tonta.io/changelog/)
+- [Blog](https://tonta.io/blog/)
+- [Security](https://tonta.io/security/)
+- [Terms of service](https://tonta.io/terms/)
+- [Privacy policy](https://tonta.io/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 22.9** — emerging · rubric 0.30.0 · scored 2026-12-07
+
+| Facet | Score |
+|---|---|
+| Discoverability | 51.7 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 48.5 |
+
+**Agent readiness 21.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 25.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tonta-io/](https://apis.io/providers/tonta-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tonta: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tonta-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
